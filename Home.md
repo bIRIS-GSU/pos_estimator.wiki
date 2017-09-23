@@ -1,0 +1,1 @@
+The ROS packages ''pos_estimator'' is a TensorFlow based project within a ROS environment to estimate an agent's position using RGB, depth, and odometry data processed via neural networks. The package consists of many nodes designed to run simultaneously. A sister package, ''pos_estimator_msgs'', carries the custom messages required to run this project.
